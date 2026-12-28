@@ -156,6 +156,12 @@ Pojem „právne úkony“ treba vykladať široko: patrí sem uzatvorenie a zme
 
 Príklad: Riaditeľa príspevkovej organizácie kraja vymenoval predseda samosprávneho kraja ako orgán zriaďovateľa. Zvýšenie jeho platu alebo odvolanie z funkcie preto nemôže urobiť sám riaditeľ ani jeho zástupca, ale orgán, ktorý ho vymenoval.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6MCdo/3/2015](https://obcan.justice.sk/content/public/item/14281d43-db01-4a5f-9e3c-c82083acd717) — 24. 2. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6MCdo-3-2015.md)
+  > „Podľa názoru dovolacieho súdu systematickým výkladom ustanovenia § 38 ods. 4 zákona o štátnej správe v školstve v spojení s ustanovením § 3 tohto predpisu ako aj v spojení s § 4 zákona č. 552/2003 Z. z. o výkone práce vo verejnom záujme (ďalej len „zákon č. 552/2003“) a s §§ 7 ods. 3 a 42 ods. 2 Zákonníka práce možno dospieť k záveru, že vymenúvanie a odvolávanie riaditeľa školy obcou ako zriaďovateľom ani podľa platnej právnej úpravy obsiahnutej v zákone o štátnej správe v školstve v znení do 31. 8. 2008, resp. do 31. 12. 2012 (kedy bola táto otázka jednoznačne novelou zákona vyriešená), nebolo rozhodovaním, na ktoré sa vzťahoval zákon o správnom konaní, a teda vymenovanie alebo odvolanie riaditeľa školy nebolo individuálnym správnym aktom.“
+  *Poznámka:* Rozhodnutie sa týka znenia zákona č. 596/2003 Z. z. do 31. 12. 2012.
+
 ### § 5 — Výberové konanie na miesto vedúceho zamestnanca
 
 **Znenie predpisu:**
@@ -211,6 +217,11 @@ Odsek 5 vyžaduje pozvanie uchádzačov najmenej sedem dní vopred. Pozývajú s
 Odsek 6 je kľúčový: komisia určí poradie, ktoré je pri obsadení funkcie záväzné, a zamestnávateľ uzavrie pracovný pomer s uchádzačom podľa poradia. Zo záväznosti poradia vyplýva, že zamestnávateľ nemôže miesto obsadiť uchádzačom umiestneným nižšie, kým lepšie umiestnený uchádzač o miesto prejavuje záujem; ak však úspešný uchádzač pracovný pomer neuzavrie, logikou ustanovenia je pokračovať podľa poradia. Odsek 7 ukladá písomne oznámiť výsledok do desiatich dní. Odsek 8 prikazuje vyhlásiť nové konanie, ak žiadny uchádzač nevyhovel. Odsek 9 pripúšťa dočasné obsadenie bez výberového konania najdlhšie na šesť mesiacov, a to len do vymenovania po úspešnom výberovom konaní. Odsek 10 zakladá súdnu ochranu uchádzača, ktorý sa cíti poškodený nedodržaním podmienok, vrátane primeranej náhrady nemajetkovej ujmy v peniazoch.
 
 Príklad: Mesto vyhlási výberové konanie na riaditeľa mestskej knižnice len desať dní pred jeho konaním a komisia má štyroch členov. Postup porušuje odsek 3 aj odsek 4; neúspešný uchádzač sa môže podľa odseku 10 domáhať ochrany na súde.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Cdo/96/2019](https://obcan.justice.sk/content/public/item/fe9644e4-88ab-4f07-9aad-01674134e6dd) — 21. 11. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Cdo-96-2019.md)
+  > „Spor, v ktorom sa domáha svojich práv uchádzač uvedený v § 5 ods. 10 zákona č. 552/2003 Z.z. … je individuálny pracovnoprávny spor vyplývajúci z „iných obdobných pracovných vzťahov“ (§ 316 ods. 1 CSP). Ide teda o spor s ochranou slabšej strany. Aktívne vecne legitimovaný je v takom spore uchádzač, ktorý „sa cíti poškodený“ v dôsledku nedodržania podmienok pri výberovom konaní. Pasívne vecne legitimovaný je zamestnávateľ uskutočňujúci výberové konanie. To, do akej miery sa uchádzač uvedený v § 5 ods. 10 zákona č. 552/2003 Z.z. opodstatnene domáha v civilnom sporovom konaní svojich práv tvrdiac, že sa „cíti poškodený“ v dôsledku nedodržania podmienok pri výberovom konaní, závisí jednak od splnenia jeho povinnosti tvrdiť rozhodujúce skutkové okolnosti, jednak od preukázania týchto okolností v procese dokazovania“
 
 ### § 6
 
@@ -519,6 +530,13 @@ Odsek 2 upravuje povinnosť vrátiť odstupné, ak zamestnanec po skončení pra
 Odsek 3 rozširuje pravidlo o vrátení na prípady prechodu medzi služobnými úradmi: ak zamestnancovi po skončení pracovného pomeru k zamestnávateľovi, ktorý je služobným úradom, vznikne pracovný pomer k inému služobnému úradu alebo štátnozamestnanecký pomer, odsek 2 sa použije primerane. Časovú pôsobnosť povinnosti vrátiť odstupné vymedzuje prechodné ustanovenie § 14c.
 
 Príklad: Zamestnankyňa dostala odstupné vo výške troch funkčných platov a po jednom mesiaci opäť nastúpi k tomu istému zamestnávateľovi. Ak sa nedohodnú inak, vráti do 15 dní pomernú časť odstupného pripadajúcu na zvyšné dni.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/377/2014](https://www.nsud.sk/data/att/a82/653017.a1d541.pdf) — 29. 11. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-377-2014.md)
+  > „Pokiaľ tento zákon č. 552/2003 Z.z. obsahuje úpravu pracovnoprávnych práv a povinností, jeho ustanovenia majú prednosť pred tými, ktoré sú v Zákonníku práce.“
+  >
+  > „Kým Zákonník práce v prípade odstupného stanovuje podmienky poskytnutia a minimálnu výšku nároku zamestnanca, zákon č. 552/2003 Z.z. ustanovením § 13b stanovuje maximálnu hranicu tohto nároku a nepriamo aj špecifickú podmienku poskytnutia odstupného nad rámec stanovený Zákonníkom práce (existenciu platnej podnikovej kolektívnej zmluvy). Uvedené ustanovenie zákona č. 552/2003 Z.z. je kogentným ustanovením nepripúšťajúcim odchýlky, a to ani v prospech zamestnanca“
 
 ### § 13c — Jednorazové mimoriadne odškodnenie
 

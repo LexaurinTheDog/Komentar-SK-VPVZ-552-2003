@@ -34,7 +34,7 @@ Každá jednotka obsahuje doslovné znenie ustanovenia vrátane poznámok pod č
 
 ## Metóda
 
-Doslovné znenie bolo prevzaté strojovo z oficiálneho portálu Slov-Lex a nie je skracované. Výklad vznikol bez komerčných právnych databáz, výhradne z textu zákona a poznámok pod čiarou; iné predpisy sa uvádzajú len v rozsahu, v akom na ne odkazuje samotný zákon. **Judikatúra nie je súčasťou tejto verzie** komentára.
+Doslovné znenie bolo prevzaté strojovo z oficiálneho portálu Slov-Lex a nie je skracované. Výklad vznikol bez komerčných právnych databáz, výhradne z textu zákona a poznámok pod čiarou; iné predpisy sa uvádzajú len v rozsahu, v akom na ne odkazuje samotný zákon. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)** komentára.
 
 ## Licencia
 
