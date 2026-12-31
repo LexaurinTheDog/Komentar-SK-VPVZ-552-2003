@@ -158,7 +158,7 @@ Príklad: Riaditeľa príspevkovej organizácie kraja vymenoval predseda samospr
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [6MCdo/3/2015](https://obcan.justice.sk/content/public/item/14281d43-db01-4a5f-9e3c-c82083acd717) — 24. 2. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6MCdo-3-2015.md)
+- *NS SR* [6MCdo/3/2015](https://obcan.justice.sk/content/public/item/14281d43-db01-4a5f-9e3c-c82083acd717) — 24. 2. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6MCdo-3-2015.md)
   > „Podľa názoru dovolacieho súdu systematickým výkladom ustanovenia § 38 ods. 4 zákona o štátnej správe v školstve v spojení s ustanovením § 3 tohto predpisu ako aj v spojení s § 4 zákona č. 552/2003 Z. z. o výkone práce vo verejnom záujme (ďalej len „zákon č. 552/2003“) a s §§ 7 ods. 3 a 42 ods. 2 Zákonníka práce možno dospieť k záveru, že vymenúvanie a odvolávanie riaditeľa školy obcou ako zriaďovateľom ani podľa platnej právnej úpravy obsiahnutej v zákone o štátnej správe v školstve v znení do 31. 8. 2008, resp. do 31. 12. 2012 (kedy bola táto otázka jednoznačne novelou zákona vyriešená), nebolo rozhodovaním, na ktoré sa vzťahoval zákon o správnom konaní, a teda vymenovanie alebo odvolanie riaditeľa školy nebolo individuálnym správnym aktom.“
   *Poznámka:* Rozhodnutie sa týka znenia zákona č. 596/2003 Z. z. do 31. 12. 2012.
 
@@ -533,7 +533,7 @@ Príklad: Zamestnankyňa dostala odstupné vo výške troch funkčných platov a
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [5Cdo/377/2014](https://www.nsud.sk/data/att/a82/653017.a1d541.pdf) — 29. 11. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-377-2014.md)
+- *NS SR* [5Cdo/377/2014](https://www.nsud.sk/data/att/a82/653017.a1d541.pdf) — 29. 11. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-377-2014.md)
   > „Pokiaľ tento zákon č. 552/2003 Z.z. obsahuje úpravu pracovnoprávnych práv a povinností, jeho ustanovenia majú prednosť pred tými, ktoré sú v Zákonníku práce.“
   >
   > „Kým Zákonník práce v prípade odstupného stanovuje podmienky poskytnutia a minimálnu výšku nároku zamestnanca, zákon č. 552/2003 Z.z. ustanovením § 13b stanovuje maximálnu hranicu tohto nároku a nepriamo aj špecifickú podmienku poskytnutia odstupného nad rámec stanovený Zákonníkom práce (existenciu platnej podnikovej kolektívnej zmluvy). Uvedené ustanovenie zákona č. 552/2003 Z.z. je kogentným ustanovením nepripúšťajúcim odchýlky, a to ani v prospech zamestnanca“
