@@ -6,7 +6,7 @@
 | Spisová značka | 6MCdo/3/2015 |
 | ECLI | ECLI:SK:NSSR:2016:3112227924.1 |
 | Dátum rozhodnutia | 24. 2. 2016 |
-| Forma | rozsudok |
+| Forma | uznesenie |
 | Plný text | [obcan.justice.sk](https://obcan.justice.sk/content/public/item/14281d43-db01-4a5f-9e3c-c82083acd717) |
 | Znenie predpisu ku dňu rozhodnutia | [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/2003/552/20160101.html#paragraf-4) |
 
